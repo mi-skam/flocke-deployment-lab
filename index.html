@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flocke Deployment Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1530;--ink:#f4f7ff;--mute:#bdcbe6;--mint:#a9f3dc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 87% 14%,#253b69,transparent 58%),var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+main{width:min(100% - 2rem,48rem);padding:clamp(1.35rem,5vw,3rem);margin-block:2rem;border:1px solid #57719e;border-radius:1.75rem;background:#12213cdc}
+.tag,dt{color:var(--mint);font:.75rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.03;letter-spacing:-.05em;margin:.5rem 0 1rem}
+p,dd{color:var(--mute)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.8rem;margin:1.5rem 0}
+dl div{border-top:1px solid #57719e;padding-top:.7rem}dd{margin:.25rem 0}
+details{border-block-start:1px solid #57719e;padding-block-start:.8rem}
+summary{cursor:pointer;color:var(--mint)}summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+</style>
+</head>
+<body><main>
+<div class="tag">Flocke / Experiment 01</div>
+<h1>Vom Commit ins Web.</h1>
+<p>Eine kleine statische Testseite für den Weg vom Quellcode zur öffentlichen URL. Keine externen Skripte, keine Cookies.</p>
+<dl><div><dt>01 / Code</dt><dd>HTML und CSS</dd></div><div><dt>02 / Version</dt><dd>Git-Commit</dd></div><div><dt>03 / Quelle</dt><dd><code>gh-pages</code></dd></div></dl>
+<details><summary>Was prüft dieser Versuch?</summary><p>Ob derselbe Stand, der im Repository liegt, über GitHub Pages abrufbar ist.</p></details>
+</main></body>
+</html>
